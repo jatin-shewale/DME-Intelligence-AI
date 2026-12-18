@@ -1,0 +1,23 @@
+{
+  "synthetic_notice": "SYNTHETIC_DEVELOPMENT_FIXTURE_NOT_OFFICIAL_POLICY",
+  "sources": [
+    {
+      "name": "Synthetic Medicare fixture",
+      "url": "https://example.test/synthetic-medicare",
+      "type": "mock_policy",
+      "allowed_in_production": false
+    },
+    {
+      "name": "Synthetic Medicaid fixture",
+      "url": "https://example.test/synthetic-medicaid",
+      "type": "mock_policy",
+      "allowed_in_production": false
+    },
+    {
+      "name": "Synthetic Commercial fixture",
+      "url": "https://example.test/synthetic-commercial",
+      "type": "mock_policy",
+      "allowed_in_production": false
+    }
+  ]
+}

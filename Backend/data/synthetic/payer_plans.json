@@ -1,0 +1,30 @@
+[
+  {
+    "payer": "Synthetic Medicare",
+    "payer_type": "medicare",
+    "plan": "Demo Medicare FFS",
+    "jurisdiction": "National",
+    "synthetic": true
+  },
+  {
+    "payer": "Synthetic State Medicaid",
+    "payer_type": "medicaid",
+    "plan": "Demo Medicaid State Plan",
+    "jurisdiction": "State XX",
+    "synthetic": true
+  },
+  {
+    "payer": "Example Commercial Health",
+    "payer_type": "commercial",
+    "plan": "Demo Commercial PPO",
+    "jurisdiction": "United States",
+    "synthetic": true
+  },
+  {
+    "payer": "Example Commercial Health",
+    "payer_type": "commercial",
+    "plan": "Demo Commercial HMO",
+    "jurisdiction": "State XX",
+    "synthetic": true
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "patient_index": 0,
+    "payer": "Synthetic Medicare",
+    "plan": "Demo Medicare FFS",
+    "member_id": "SYNTH-MED-0001",
+    "payer_type": "medicare",
+    "synthetic": true
+  },
+  {
+    "patient_index": 1,
+    "payer": "Synthetic State Medicaid",
+    "plan": "Demo Medicaid State Plan",
+    "member_id": "SYNTH-MED-0002",
+    "payer_type": "medicaid",
+    "synthetic": true
+  },
+  {
+    "patient_index": 2,
+    "payer": "Example Commercial Health",
+    "plan": "Demo Commercial PPO",
+    "member_id": "SYNTH-MED-0003",
+    "payer_type": "commercial",
+    "synthetic": true
+  }
+]

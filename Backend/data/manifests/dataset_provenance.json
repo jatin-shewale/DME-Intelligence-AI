@@ -1,0 +1,69 @@
+{
+  "synthetic_notice": "SYNTHETIC_DEVELOPMENT_FIXTURE_NOT_OFFICIAL_POLICY",
+  "all_data_is_synthetic": true,
+  "datasets": [
+    {
+      "name": "synthetic patients",
+      "records": 25,
+      "path": "data/synthetic/patients.json",
+      "publisher": "Local mock generator",
+      "official": false
+    },
+    {
+      "name": "synthetic providers",
+      "records": 10,
+      "path": "data/synthetic/providers.json",
+      "publisher": "Local mock generator",
+      "official": false
+    },
+    {
+      "name": "synthetic DME cases",
+      "records": 30,
+      "path": "data/synthetic/dme_cases.json",
+      "publisher": "Local mock generator",
+      "official": false
+    },
+    {
+      "name": "synthetic document manifest",
+      "records": 50,
+      "path": "data/synthetic/documents_manifest.json",
+      "publisher": "Local mock generator",
+      "official": false
+    },
+    {
+      "name": "synthetic clinical records",
+      "records": 5,
+      "path": "data/synthetic/clinical_records.json",
+      "publisher": "Local mock generator",
+      "official": false
+    },
+    {
+      "name": "synthetic payer plans",
+      "records": 4,
+      "path": "data/synthetic/payer_plans.json",
+      "publisher": "Local mock generator",
+      "official": false
+    },
+    {
+      "name": "synthetic equipment catalog",
+      "records": 10,
+      "path": "data/synthetic/equipment_catalog.json",
+      "publisher": "Local mock generator",
+      "official": false
+    },
+    {
+      "name": "synthetic diagnosis catalog",
+      "records": 5,
+      "path": "data/synthetic/diagnosis_catalog.json",
+      "publisher": "Local mock generator",
+      "official": false
+    },
+    {
+      "name": "synthetic policy fixtures",
+      "records": 3,
+      "path": "data/policy_fixtures",
+      "publisher": "Local mock generator",
+      "official": false
+    }
+  ]
+}

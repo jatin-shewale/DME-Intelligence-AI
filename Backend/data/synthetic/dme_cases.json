@@ -1,0 +1,182 @@
+[
+  {
+    "case_number": "SYNTH-CASE-001",
+    "equipment": "CPAP",
+    "status": "not_started",
+    "scenario": "complete_documentation"
+  },
+  {
+    "case_number": "SYNTH-CASE-002",
+    "equipment": "Standard wheelchair",
+    "status": "needs_information",
+    "scenario": "missing_prescription"
+  },
+  {
+    "case_number": "SYNTH-CASE-003",
+    "equipment": "Hospital bed",
+    "status": "needs_review",
+    "scenario": "missing_clinical_evidence"
+  },
+  {
+    "case_number": "SYNTH-CASE-004",
+    "equipment": "Portable oxygen concentrator",
+    "status": "needs_review",
+    "scenario": "incorrect_patient_identity"
+  },
+  {
+    "case_number": "SYNTH-CASE-005",
+    "equipment": "Walker",
+    "status": "needs_review",
+    "scenario": "conflicting_dob"
+  },
+  {
+    "case_number": "SYNTH-CASE-006",
+    "equipment": "CPAP",
+    "status": "needs_review",
+    "scenario": "unclear_equipment"
+  },
+  {
+    "case_number": "SYNTH-CASE-007",
+    "equipment": "Nebulizer",
+    "status": "insufficient_policy_evidence",
+    "scenario": "no_policy_found"
+  },
+  {
+    "case_number": "SYNTH-CASE-008",
+    "equipment": "Compression garment",
+    "status": "needs_review",
+    "scenario": "expired_policy"
+  },
+  {
+    "case_number": "SYNTH-CASE-009",
+    "equipment": "Patient lift",
+    "status": "needs_review",
+    "scenario": "multiple_payer_policies"
+  },
+  {
+    "case_number": "SYNTH-CASE-010",
+    "equipment": "Wound care supplies",
+    "status": "rejected",
+    "scenario": "reviewer_rejects_ai"
+  },
+  {
+    "case_number": "SYNTH-CASE-011",
+    "equipment": "CPAP",
+    "status": "approved",
+    "scenario": "reviewer_corrects_finding"
+  },
+  {
+    "case_number": "SYNTH-CASE-012",
+    "equipment": "Hospital bed",
+    "status": "needs_review",
+    "scenario": "workflow_resume"
+  },
+  {
+    "case_number": "SYNTH-CASE-013",
+    "equipment": "Walker",
+    "status": "not_started",
+    "scenario": "complete_documentation"
+  },
+  {
+    "case_number": "SYNTH-CASE-014",
+    "equipment": "Wheelchair",
+    "status": "needs_information",
+    "scenario": "missing_prescription"
+  },
+  {
+    "case_number": "SYNTH-CASE-015",
+    "equipment": "Oxygen",
+    "status": "needs_review",
+    "scenario": "missing_clinical_evidence"
+  },
+  {
+    "case_number": "SYNTH-CASE-016",
+    "equipment": "CPAP",
+    "status": "needs_review",
+    "scenario": "conflicting_dob"
+  },
+  {
+    "case_number": "SYNTH-CASE-017",
+    "equipment": "Crutches",
+    "status": "not_started",
+    "scenario": "complete_documentation"
+  },
+  {
+    "case_number": "SYNTH-CASE-018",
+    "equipment": "Nebulizer",
+    "status": "needs_information",
+    "scenario": "missing_clinical_evidence"
+  },
+  {
+    "case_number": "SYNTH-CASE-019",
+    "equipment": "Compression garment",
+    "status": "needs_review",
+    "scenario": "unclear_equipment"
+  },
+  {
+    "case_number": "SYNTH-CASE-020",
+    "equipment": "Patient lift",
+    "status": "insufficient_policy_evidence",
+    "scenario": "no_policy_found"
+  },
+  {
+    "case_number": "SYNTH-CASE-021",
+    "equipment": "Wound care supplies",
+    "status": "needs_review",
+    "scenario": "multiple_payer_policies"
+  },
+  {
+    "case_number": "SYNTH-CASE-022",
+    "equipment": "Hospital bed",
+    "status": "approved",
+    "scenario": "workflow_resume"
+  },
+  {
+    "case_number": "SYNTH-CASE-023",
+    "equipment": "CPAP",
+    "status": "needs_information",
+    "scenario": "missing_prescription"
+  },
+  {
+    "case_number": "SYNTH-CASE-024",
+    "equipment": "Walker",
+    "status": "needs_review",
+    "scenario": "incorrect_patient_identity"
+  },
+  {
+    "case_number": "SYNTH-CASE-025",
+    "equipment": "Oxygen",
+    "status": "needs_review",
+    "scenario": "expired_policy"
+  },
+  {
+    "case_number": "SYNTH-CASE-026",
+    "equipment": "Wheelchair",
+    "status": "needs_review",
+    "scenario": "reviewer_rejects_ai"
+  },
+  {
+    "case_number": "SYNTH-CASE-027",
+    "equipment": "CPAP",
+    "status": "ready_for_human_approval",
+    "scenario": "complete_documentation"
+  },
+  {
+    "case_number": "SYNTH-CASE-028",
+    "equipment": "Hospital bed",
+    "status": "needs_review",
+    "scenario": "conflicting_dob"
+  },
+  {
+    "case_number": "SYNTH-CASE-029",
+    "equipment": "Nebulizer",
+    "status": "needs_information",
+    "scenario": "missing_prescription"
+  },
+  {
+    "case_number": "SYNTH-CASE-030",
+    "equipment": "Compression garment",
+    "status": "needs_review",
+    "scenario": "reviewer_corrects_finding"
+  }
+]

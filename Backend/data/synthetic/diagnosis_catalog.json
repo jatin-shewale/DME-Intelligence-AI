@@ -1,0 +1,13 @@
+[
+  { "code": "G47.33", "description": "Synthetic obstructive sleep apnea" },
+  {
+    "code": "J44.9",
+    "description": "Synthetic chronic obstructive pulmonary disease"
+  },
+  {
+    "code": "Z99.89",
+    "description": "Synthetic dependence on enabling machine"
+  },
+  { "code": "M62.81", "description": "Synthetic muscle weakness" },
+  { "code": "I83.90", "description": "Synthetic venous insufficiency" }
+]

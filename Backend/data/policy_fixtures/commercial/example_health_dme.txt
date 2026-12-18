@@ -1,0 +1,9 @@
+SYNTHETIC_DEVELOPMENT_FIXTURE_NOT_OFFICIAL_POLICY
+Payer: Example Commercial Health
+Policy: Demo Commercial DME Checklist
+Version: synthetic-2026.01
+Equipment: Mobility, respiratory, wound care
+Jurisdiction: Demo commercial network
+Effective: 2026-01-01
+Required information: in-network provider, plan authorization, medical necessity narrative, diagnosis evidence and supporting measurements.
+This is fictional mock policy data and must never be used for real coverage decisions.

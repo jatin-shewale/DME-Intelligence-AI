@@ -1,0 +1,9 @@
+SYNTHETIC_DEVELOPMENT_FIXTURE_NOT_OFFICIAL_POLICY
+Payer: Synthetic State Medicaid
+Policy: Demo State XX DME Manual
+Version: synthetic-2026.01
+Equipment: Wheelchairs, hospital beds, oxygen, CPAP
+Jurisdiction: State XX demo
+Effective: 2026-01-01
+Required information: member eligibility, signed prescriber order, clinical documentation, prior authorization for selected equipment.
+This is fictional mock policy data and must never be used for real coverage decisions.

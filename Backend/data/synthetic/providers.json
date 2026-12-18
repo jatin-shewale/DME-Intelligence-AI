@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Dr. Avery Example MD",
+    "npi": "1234567893",
+    "organization_name": "Synthetic Sleep Medicine",
+    "specialty": "Pulmonology",
+    "address": { "city": "Mockville", "state": "XX" },
+    "synthetic": true
+  },
+  {
+    "name": "Jordan Sample NP",
+    "npi": "1490769848",
+    "organization_name": "Example Family Practice",
+    "specialty": "Family Medicine",
+    "address": { "city": "Mockville", "state": "XX" },
+    "synthetic": true
+  },
+  {
+    "name": "Morgan Test DO",
+    "npi": "1098765437",
+    "organization_name": "Fictional Orthopedics",
+    "specialty": "Orthopedics",
+    "address": { "city": "Mockville", "state": "XX" },
+    "synthetic": true
+  },
+  {
+    "name": "Riley Fiction MD",
+    "npi": "1000000000",
+    "organization_name": "Sample Rehabilitation",
+    "specialty": "Physical Medicine",
+    "address": { "city": "Mockville", "state": "XX" },
+    "synthetic": true
+  },
+  {
+    "name": "Casey Mock PA",
+    "npi": "1000000001",
+    "organization_name": "Demo Primary Care",
+    "specialty": "Primary Care",
+    "address": { "city": "Mockville", "state": "XX" },
+    "synthetic": true
+  },
+  {
+    "name": "Taylor Demo MD",
+    "npi": "1000000002",
+    "organization_name": "Synthetic Wound Clinic",
+    "specialty": "Wound Care",
+    "address": { "city": "Mockville", "state": "XX" },
+    "synthetic": true
+  },
+  {
+    "name": "Quinn Synthetic RN",
+    "npi": "1000000003",
+    "organization_name": "Illustrative Home Health",
+    "specialty": "Home Health",
+    "address": { "city": "Mockville", "state": "XX" },
+    "synthetic": true
+  },
+  {
+    "name": "Parker Illustrative MD",
+    "npi": "1000000004",
+    "organization_name": "Placeholder Oxygen Care",
+    "specialty": "Pulmonology",
+    "address": { "city": "Mockville", "state": "XX" },
+    "synthetic": true
+  },
+  {
+    "name": "Dakota Practice DPM",
+    "npi": "1000000005",
+    "organization_name": "Fictitious Podiatry",
+    "specialty": "Podiatry",
+    "address": { "city": "Mockville", "state": "XX" },
+    "synthetic": true
+  },
+  {
+    "name": "Skyler Development OT",
+    "npi": "1000000006",
+    "organization_name": "Example Mobility Clinic",
+    "specialty": "Occupational Therapy",
+    "address": { "city": "Mockville", "state": "XX" },
+    "synthetic": true
+  }
+]

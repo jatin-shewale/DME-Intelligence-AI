@@ -1,0 +1,52 @@
+[
+  {
+    "patient_index": 0,
+    "diagnosis": "G47.33",
+    "diagnosis_description": "Synthetic obstructive sleep apnea diagnosis",
+    "evidence_type": "sleep_study",
+    "status": "found",
+    "page": 2,
+    "quote": "Synthetic fixture: sleep study result page",
+    "synthetic": true
+  },
+  {
+    "patient_index": 1,
+    "diagnosis": "Z99.89",
+    "diagnosis_description": "Synthetic mobility dependence",
+    "evidence_type": "face_to_face",
+    "status": "partially_found",
+    "page": 1,
+    "quote": "Synthetic fixture: encounter note",
+    "synthetic": true
+  },
+  {
+    "patient_index": 2,
+    "diagnosis": "J44.9",
+    "diagnosis_description": "Synthetic chronic pulmonary disease",
+    "evidence_type": "oxygen_test",
+    "status": "found",
+    "page": 3,
+    "quote": "Synthetic fixture: oxygen testing result",
+    "synthetic": true
+  },
+  {
+    "patient_index": 3,
+    "diagnosis": "M62.81",
+    "diagnosis_description": "Synthetic muscle weakness",
+    "evidence_type": "physician_order",
+    "status": "missing",
+    "page": null,
+    "quote": null,
+    "synthetic": true
+  },
+  {
+    "patient_index": 4,
+    "diagnosis": "I83.90",
+    "diagnosis_description": "Synthetic venous insufficiency",
+    "evidence_type": "wound_assessment",
+    "status": "conflicting",
+    "page": 4,
+    "quote": "Synthetic fixture: two conflicting measurements",
+    "synthetic": true
+  }
+]

@@ -1,0 +1,9 @@
+SYNTHETIC_DEVELOPMENT_FIXTURE_NOT_OFFICIAL_POLICY
+Payer: Synthetic Medicare
+Policy: Demo CPAP Documentation Requirements
+Version: synthetic-2026.01
+Equipment: CPAP / HCPCS E0601
+Jurisdiction: National demo
+Effective: 2026-01-01
+Required information: prescriber order, face-to-face encounter, sleep study evidence, signature and date.
+This is fictional mock policy data and must never be used for real coverage decisions.

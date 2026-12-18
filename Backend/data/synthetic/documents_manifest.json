@@ -1,0 +1,352 @@
+[
+  {
+    "document_id": "SYNTH-DOC-001",
+    "filename": "001_prescription.txt",
+    "document_type": "Prescription",
+    "case_index": 0,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-002",
+    "filename": "002_sleep_study.txt",
+    "document_type": "Sleep Study",
+    "case_index": 0,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-003",
+    "filename": "003_medical_necessity.txt",
+    "document_type": "Letter of Medical Necessity",
+    "case_index": 1,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-004",
+    "filename": "004_face_to_face.txt",
+    "document_type": "Face-to-Face Encounter",
+    "case_index": 1,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-005",
+    "filename": "005_demographics.txt",
+    "document_type": "Patient Demographics",
+    "case_index": 2,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-006",
+    "filename": "006_insurance_card.txt",
+    "document_type": "Insurance Card",
+    "case_index": 2,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-007",
+    "filename": "007_oxygen_test.txt",
+    "document_type": "Oxygen Testing",
+    "case_index": 3,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-008",
+    "filename": "008_clinical_note.txt",
+    "document_type": "Clinical Notes",
+    "case_index": 3,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-009",
+    "filename": "009_delivery_ticket.txt",
+    "document_type": "Delivery Ticket",
+    "case_index": 4,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-010",
+    "filename": "010_proof_delivery.txt",
+    "document_type": "Proof of Delivery",
+    "case_index": 4,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-011",
+    "filename": "011_progress_note.txt",
+    "document_type": "Physician Progress Notes",
+    "case_index": 5,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-012",
+    "filename": "012_prior_authorization.txt",
+    "document_type": "Prior Authorization",
+    "case_index": 5,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-013",
+    "filename": "013_prescription.txt",
+    "document_type": "Prescription",
+    "case_index": 6,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-014",
+    "filename": "014_clinical_note.txt",
+    "document_type": "Clinical Notes",
+    "case_index": 6,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-015",
+    "filename": "015_medical_records.txt",
+    "document_type": "Medical Records",
+    "case_index": 7,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-016",
+    "filename": "016_wound_assessment.txt",
+    "document_type": "Wound Assessment",
+    "case_index": 7,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-017",
+    "filename": "017_prescription.txt",
+    "document_type": "Prescription",
+    "case_index": 8,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-018",
+    "filename": "018_face_to_face.txt",
+    "document_type": "Face-to-Face Encounter",
+    "case_index": 8,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-019",
+    "filename": "019_sleep_study.txt",
+    "document_type": "Sleep Study",
+    "case_index": 9,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-020",
+    "filename": "020_delivery_ticket.txt",
+    "document_type": "Delivery Ticket",
+    "case_index": 9,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-021",
+    "filename": "021_insurance_eligibility.txt",
+    "document_type": "Insurance Eligibility",
+    "case_index": 10,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-022",
+    "filename": "022_prescription.txt",
+    "document_type": "Prescription",
+    "case_index": 10,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-023",
+    "filename": "023_clinical_note.txt",
+    "document_type": "Clinical Notes",
+    "case_index": 11,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-024",
+    "filename": "024_medical_necessity.txt",
+    "document_type": "Letter of Medical Necessity",
+    "case_index": 11,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-025",
+    "filename": "025_progress_note.txt",
+    "document_type": "Physician Progress Notes",
+    "case_index": 12,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-026",
+    "filename": "026_prescription.txt",
+    "document_type": "Prescription",
+    "case_index": 12,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-027",
+    "filename": "027_demographics.txt",
+    "document_type": "Patient Demographics",
+    "case_index": 13,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-028",
+    "filename": "028_face_to_face.txt",
+    "document_type": "Face-to-Face Encounter",
+    "case_index": 13,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-029",
+    "filename": "029_oxygen_test.txt",
+    "document_type": "Oxygen Testing",
+    "case_index": 14,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-030",
+    "filename": "030_clinical_note.txt",
+    "document_type": "Clinical Notes",
+    "case_index": 14,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-031",
+    "filename": "031_sleep_study.txt",
+    "document_type": "Sleep Study",
+    "case_index": 15,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-032",
+    "filename": "032_prescription.txt",
+    "document_type": "Prescription",
+    "case_index": 15,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-033",
+    "filename": "033_clinical_note.txt",
+    "document_type": "Clinical Notes",
+    "case_index": 16,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-034",
+    "filename": "034_delivery_ticket.txt",
+    "document_type": "Delivery Ticket",
+    "case_index": 16,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-035",
+    "filename": "035_medical_necessity.txt",
+    "document_type": "Letter of Medical Necessity",
+    "case_index": 17,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-036",
+    "filename": "036_prescription.txt",
+    "document_type": "Prescription",
+    "case_index": 17,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-037",
+    "filename": "037_wound_assessment.txt",
+    "document_type": "Wound Assessment",
+    "case_index": 18,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-038",
+    "filename": "038_insurance_card.txt",
+    "document_type": "Insurance Card",
+    "case_index": 18,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-039",
+    "filename": "039_prior_authorization.txt",
+    "document_type": "Prior Authorization",
+    "case_index": 19,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-040",
+    "filename": "040_clinical_note.txt",
+    "document_type": "Clinical Notes",
+    "case_index": 19,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-041",
+    "filename": "041_medical_records.txt",
+    "document_type": "Medical Records",
+    "case_index": 20,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-042",
+    "filename": "042_proof_delivery.txt",
+    "document_type": "Proof of Delivery",
+    "case_index": 20,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-043",
+    "filename": "043_prescription.txt",
+    "document_type": "Prescription",
+    "case_index": 21,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-044",
+    "filename": "044_face_to_face.txt",
+    "document_type": "Face-to-Face Encounter",
+    "case_index": 21,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-045",
+    "filename": "045_oxygen_test.txt",
+    "document_type": "Oxygen Testing",
+    "case_index": 22,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-046",
+    "filename": "046_progress_note.txt",
+    "document_type": "Physician Progress Notes",
+    "case_index": 22,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-047",
+    "filename": "047_delivery_ticket.txt",
+    "document_type": "Delivery Ticket",
+    "case_index": 23,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-048",
+    "filename": "048_prescription.txt",
+    "document_type": "Prescription",
+    "case_index": 23,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-049",
+    "filename": "049_insurance_eligibility.txt",
+    "document_type": "Insurance Eligibility",
+    "case_index": 24,
+    "synthetic": true
+  },
+  {
+    "document_id": "SYNTH-DOC-050",
+    "filename": "050_medical_necessity.txt",
+    "document_type": "Letter of Medical Necessity",
+    "case_index": 24,
+    "synthetic": true
+  }
+]

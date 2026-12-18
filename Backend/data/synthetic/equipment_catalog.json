@@ -1,0 +1,72 @@
+[
+  {
+    "name": "CPAP device",
+    "category": "sleep_apnea",
+    "hcpcs_code": "E0601",
+    "aliases": ["cpap", "continuous positive airway pressure"],
+    "synthetic": true
+  },
+  {
+    "name": "Standard wheelchair",
+    "category": "wheelchairs",
+    "hcpcs_code": "K0001",
+    "aliases": ["wheelchair", "manual wheelchair"],
+    "synthetic": true
+  },
+  {
+    "name": "Hospital bed",
+    "category": "hospital_beds",
+    "hcpcs_code": "E0250",
+    "aliases": ["hospital bed", "semi-electric bed"],
+    "synthetic": true
+  },
+  {
+    "name": "Portable oxygen concentrator",
+    "category": "oxygen",
+    "hcpcs_code": "E0431",
+    "aliases": ["portable oxygen", "oxygen concentrator"],
+    "synthetic": true
+  },
+  {
+    "name": "Walker",
+    "category": "walkers",
+    "hcpcs_code": "E0143",
+    "aliases": ["walker", "walkers"],
+    "synthetic": true
+  },
+  {
+    "name": "Nebulizer",
+    "category": "respiratory",
+    "hcpcs_code": "E0570",
+    "aliases": ["nebulizer", "aerosol compressor"],
+    "synthetic": true
+  },
+  {
+    "name": "Patient lift",
+    "category": "patient_lifts",
+    "hcpcs_code": "E0630",
+    "aliases": ["patient lift", "hoyer lift"],
+    "synthetic": true
+  },
+  {
+    "name": "Compression garment",
+    "category": "wound_care",
+    "hcpcs_code": "A6549",
+    "aliases": ["compression garment", "compression stocking"],
+    "synthetic": true
+  },
+  {
+    "name": "Wound care supplies",
+    "category": "wound_care",
+    "hcpcs_code": "A6257",
+    "aliases": ["wound dressing", "wound care"],
+    "synthetic": true
+  },
+  {
+    "name": "Crutches",
+    "category": "mobility",
+    "hcpcs_code": "E0114",
+    "aliases": ["crutches", "underarm crutches"],
+    "synthetic": true
+  }
+]
